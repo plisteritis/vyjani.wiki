@@ -15,4 +15,12 @@ Meeting 1 (07/03/23):
 
 Meeting 2 (07/08/23):
 
+* Watched git video + homebrew installation, terminal setup, and basic terminal commands - Vy is a git legend
 * watch newjeans videos!!!
+* **Next Steps:**
+  * Discussing project logistics further - solidifying our vision 
+    * (empathize section of design thinking process)
+    * color scheme content
+  * discussing potential frameworks/systems used in project...vague for now...
+    * Django (?) -ajani
+    * Bulma/Bootstrap/Tailwind for CSS -vy
