@@ -25,7 +25,7 @@ Meeting 2 (07/08/23):
     * Django (?) -ajani
     * Bulma/Bootstrap/Tailwind for CSS -vy
 
-Meeting 3 (07/15/23):
+Meeting 3 (07/15/23 and 07/16/23):
 * Color palette
 * Solidifying the different aspects of the website
   * "Empathizing with your audience" - Jafaru meeting
