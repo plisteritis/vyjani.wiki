@@ -4,6 +4,7 @@ Fan Site Examples:
 * https://slipknot1.com/
 * https://twicefiles.com/
 * https://www.kelela.co/
+* https://newjeans.kr/
 
 Project Design:
 
