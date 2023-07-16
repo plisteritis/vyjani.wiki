@@ -24,3 +24,8 @@ Meeting 2 (07/08/23):
   * discussing potential frameworks/systems used in project...vague for now...
     * Django (?) -ajani
     * Bulma/Bootstrap/Tailwind for CSS -vy
+
+Meeting 3 (07/15/23):
+* Color palette
+* Solidifying the different aspects of the website
+  * "Empathizing with your audience" - Jafaru meeting
