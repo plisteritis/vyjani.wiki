@@ -9,7 +9,9 @@ Major Steps:
     * Members - info on each member
       * Role in group, birth date, background
     * Discography - iframes, 
-    * News - comeback details 
+    * Twitter API to get get most recent tweets on newjeans (or info if we link like a news acct.)
+    * News - comeback details ^
+    * User System
     * Merch System - checkout/cart feature
     * Fan Showcase - Artist spotlight, highlighting different fans that show a lot of appreciation for the group
 * Design:
