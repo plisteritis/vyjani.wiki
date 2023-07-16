@@ -14,6 +14,7 @@ Major Steps:
     * User System
     * Merch System - checkout/cart feature
     * Fan Showcase - Artist spotlight, highlighting different fans that show a lot of appreciation for the group
+    * Subreddit by for newjeans fans
 * Design:
 * Work Session:
   * MVP (Minimum Viable Product):  
