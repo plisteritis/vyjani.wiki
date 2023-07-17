@@ -29,3 +29,11 @@ Meeting 3 (07/15/23 and 07/16/23):
 * Color palette
 * Solidifying the different aspects of the website
   * "Empathizing with your audience" - Jafaru meeting
+* Solidified actual features
+* **Next Steps:**
+  * Paper sketches
+  * Figma prototyping + wireframing 
+  * HTML Basics
+  * Homework:
+    * Vy: Paper Sketches
+    * Ajani: Downloading Figma + mini-HTML tutorial
