@@ -17,6 +17,13 @@ Major Steps:
     * Subreddit by for newjeans fans
     * Check out related sites...
 * Design:
+  * Selecting Actual Features
+    * Homepage 
+    * Members Page - Information on each member 
+      * Role in group, birth date, background
+    * User System
+    * Discography
+    * Fan Showcase (Artist Spotlight)/News - Twitter API
 * Work Session:
   * MVP (Minimum Viable Product):  
 * Reflection:
