@@ -11,7 +11,7 @@ Major Steps:
     * Discography - iframes, 
     * Twitter API to get get most recent tweets on newjeans (or info if we link like a news acct.)
     * News - comeback details ^
-    * User System
+    * User System 
     * Merch System - checkout/cart feature
     * Fan Showcase - Artist spotlight, highlighting different fans that show a lot of appreciation for the group
     * Subreddit by for newjeans fans
@@ -21,7 +21,7 @@ Major Steps:
     * Homepage 
     * Members Page - Information on each member 
       * Role in group, birth date, background
-    * User System
+    * User System - React Native
     * Discography
     * Fan Showcase (Artist Spotlight)/News - Twitter API
 * Work Session:
