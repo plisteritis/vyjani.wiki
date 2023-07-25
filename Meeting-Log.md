@@ -37,3 +37,12 @@ Meeting 3 (07/15/23 and 07/16/23):
   * Homework:
     * Vy: Paper Sketches
     * Ajani: Downloading Figma + mini-HTML tutorial
+
+Meeting 4 (~07/25/23 and 07/27/23):
+* 07/25/23:
+  * Discussing paper sketches
+    * Homepage: 5 members in the middle with slipknot navigation to different pages, continuous throughout
+    * Discography: Carousel showcasing each release ('NewJeans', 'Ditto', 'OMG', 'Zero', 'Super Shy', 'Get Up')
+      * When someone has been on a video for more than a few seconds it shows a preview of the mv
+      * Bunny in middle of selection buttons
+
