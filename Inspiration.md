@@ -5,6 +5,7 @@ Fan Site Examples:
 * https://twicefiles.com/
 * https://www.kelela.co/
 * https://newjeans.kr/
+* https://www.davidmilan.com/ (for fan showcase)
 
 Project Design:
 
