@@ -47,6 +47,6 @@ Meeting 4 (~07/25/23 and 07/27/23):
       * Bunny in middle of selection buttons
     * Gallery/Fan Showcase: mega-collage of artwork; lines from the song as placeholder images, hover over the art to see the user
     * Member Page: real-life showcase, for each member; B&W -hover-> Color
-
+    * Decoding header on website!
     * Vertical/Diagonal fighting game character select screen as setup
 
