@@ -45,4 +45,8 @@ Meeting 4 (~07/25/23 and 07/27/23):
     * Discography: Carousel showcasing each release ('NewJeans', 'Ditto', 'OMG', 'Zero', 'Super Shy', 'Get Up')
       * When someone has been on a video for more than a few seconds it shows a preview of the mv
       * Bunny in middle of selection buttons
+    * Gallery/Fan Showcase: mega-collage of artwork; lines from the song as placeholder images, hover over the art to see the user
+    * Member Page: real-life showcase, for each member; B&W -hover-> Color
+
+    * Vertical/Diagonal fighting game character select screen as setup
 
