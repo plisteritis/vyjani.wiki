@@ -38,7 +38,7 @@ Meeting 3 (07/15/23 and 07/16/23):
     * Vy: Paper Sketches
     * Ajani: Downloading Figma + mini-HTML tutorial
 
-Meeting 4 (~07/25/23 and 07/27/23):
+Meeting 4 (~07/25/23 and 07/29/23):
 * 07/25/23:
   * Discussing paper sketches
     * Homepage: 5 members in the middle with slipknot navigation to different pages, continuous throughout
@@ -49,4 +49,7 @@ Meeting 4 (~07/25/23 and 07/27/23):
     * Member Page: real-life showcase, for each member; B&W -hover-> Color
     * Decoding header on website!
     * Vertical/Diagonal fighting game character select screen as setup
+* 07/29/23:
+  * 
+
 
