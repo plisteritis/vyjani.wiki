@@ -50,6 +50,6 @@ Meeting 4 (~07/25/23 and 07/29/23):
     * Decoding header on website!
     * Vertical/Diagonal fighting game character select screen as setup
 * 07/29/23:
-  * 
+  * "puffy 3d heart png" - potential images of interest?
 
 
