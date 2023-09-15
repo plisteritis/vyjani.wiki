@@ -27,3 +27,4 @@ Major Steps:
 * Work Session:
   * MVP (Minimum Viable Product):  
 * Reflection:
+* NewJeans Elements: https://drive.google.com/drive/folders/1RpTwJ-RoZONXXYURhL7bYAb_2hElFQsN
